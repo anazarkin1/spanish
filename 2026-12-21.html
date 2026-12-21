@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cuaderno de español · 21 de diciembre · El pasado</title>
+<style>
+
+*{box-sizing:border-box}
+:root{color-scheme:light;--text:#202b34;--blue:#184d79;--dim:#51606e;--line:#c8d1d9;--sans:system-ui,-apple-system,sans-serif}
+body{margin:0 auto;max-width:825px;background:white;color:var(--text);padding:0 28px 36px;font:18px/1.45 Georgia,'Times New Roman',serif}
+nav,footer,.actions{font:14px/1.4 var(--sans);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+nav{padding:18px 0 14px;border-bottom:1px solid var(--line);justify-content:space-between}
+nav b{font-weight:600;letter-spacing:.02em}
+button,select{cursor:pointer;font:inherit;color:var(--blue);background:white;border:1px solid var(--line);padding:9px 13px;border-radius:4px;max-width:100%}
+button:disabled{opacity:.42;cursor:default}
+button:not(:disabled):hover,select:hover{border-color:var(--blue)}
+select{min-width:0;text-overflow:ellipsis}
+button:focus-visible,select:focus-visible{outline:2px solid #3884bd;outline-offset:3px}
+.over{margin:24px 0 2px;color:var(--blue);font:650 12px/1.4 var(--sans);letter-spacing:.1em;text-transform:uppercase}
+h1{font-size:clamp(28px,4vw,36px);line-height:1.13;font-weight:normal;letter-spacing:-.02em;margin:4px 0 9px}
+.rule{margin:0;font:15px/1.48 var(--sans)}
+.example{margin:12px 0 14px;border-left:3px solid #9ab8cd;padding:3px 0 3px 12px;color:#40505f;font-size:17px}
+.example b{color:var(--blue);font:600 13px var(--sans);margin-right:5px}
+.example strong{color:var(--blue);font-style:italic}
+ol{margin:0;padding:0 0 0 28px}
+li{padding:6px 0 6px 5px;line-height:1.97}
+li::marker{font:500 14px var(--sans);color:var(--dim)}
+i{color:var(--dim);font-size:.91em}
+input{max-width:100%;margin:0 1px;border:0;border-radius:0;border-bottom:1px solid #70808c;padding:1px 2px 2px;line-height:1.25;font:inherit;height:1.7em;color:#154e8e;text-align:center;background:transparent;vertical-align:baseline}
+input:focus{outline:none;border-color:#185e9a;background:#eef6fd;box-shadow:0 1px #185e9a}
+input.good{color:#006550;border-color:#159472}
+input.wrong{background:#fff1ec;border-color:#af3e20}
+input.accent{background:#fff6ce;border-color:#a66a0c}
+.feedback{color:#994228;font:13px/1.4 var(--sans);display:block}
+.feedback:empty{display:none}
+.feedback.ok{color:#006550}.feedback.tonic{color:#815400}.feedback.key{color:var(--blue)}
+.actions{border-top:1px solid var(--line);padding-top:16px;margin-top:12px}
+#check{background:var(--blue);color:white;border-color:var(--blue);font-weight:600}
+#check:hover{background:#0d365a}
+#clear{border:none;text-decoration:underline;text-underline-offset:3px;color:var(--dim);padding:8px 1px;margin-left:auto}
+#result{color:var(--blue);font:500 14px/1.4 var(--sans);margin:10px 0 0}
+#result:empty{display:none}
+footer{justify-content:space-between;margin-top:23px}
+footer small{color:var(--dim);font-size:12px;text-align:center}
+[hidden]{display:none!important}
+noscript{font:15px var(--sans);color:var(--blue)}
+@media(max-width:600px){
+ body{padding:0 16px 28px;font-size:17px}nav{gap:10px}select{width:100%}
+ .over{margin-top:17px}ol{padding-left:23px}li{padding-left:3px;line-height:2.08}
+ .actions{gap:10px}button{padding:10px}footer small{order:3;flex:0 0 100%}
+}
+
+
+:root{--blue:#184d79;--dim:#51606e}
+body{max-width:860px}
+nav b{color:var(--blue)}nav select{font-size:14px}
+.over{display:flex;align-items:center;gap:12px}
+.over span{font-weight:500;letter-spacing:.04em}
+h1{font-size:clamp(28px,4vw,36px)}
+input{padding:1px 2px 2px;font:inherit;width:10.2ch}
+#s2 input{width:15.7ch}
+.actions{gap:9px}
+button{min-height:38px}
+.example{margin:12px 0}
+.rule{color:#344956}
+li{padding-block:5px}
+small.feedback{padding:1px 0 2px}
+.speak{border-left:3px solid #328475;margin:18px 0 10px 0;padding:1px 10px 1px 13px;color:#243f3d;font:16px/1.48 Georgia,'Times New Roman',serif}
+.speak b{display:block;color:#1c675c;letter-spacing:.06em;text-transform:uppercase;font:650 11px/1.8 var(--sans);margin-bottom:3px}
+footer{margin-top:18px}#saveInfo{max-width:52%;text-align:center}
+.foot{border-top:1px solid var(--line);margin:18px 0 0;padding-top:13px;font:14px/1.48 var(--sans);color:var(--dim)}
+.foot summary{color:var(--blue);font-weight:600;cursor:pointer;width:fit-content;padding:3px 0}
+.foot p{margin:8px 0}
+.foot .labels{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;border-top:1px solid #e1e6eb;padding:7px 0}
+.labels span{overflow-wrap:anywhere;max-width:100%}
+.foot select{padding:5px;font-size:13px}
+.foot .counts{color:var(--text);font-variant-numeric:tabular-nums}
+.foot button{margin-top:8px}
+footer button:disabled{visibility:hidden}
+[hidden]{display:none!important}
+:focus-visible{outline-offset:3px}
+@media(max-width:600px){
+ body{font-size:17px}
+ .over{font-size:11px;gap:8px}
+ nav{padding-top:14px}nav select{width:100%}
+ li{line-height:2.05;padding-block:6px}
+ .actions{gap:8px}#clear{margin-left:0}
+ #saveInfo{max-width:none;text-align:center}
+ footer{margin-top:15px;gap:9px}
+ .speak{font-size:16px}
+}
+@media print{
+ @page{size:A4;margin:16mm 17mm}
+ body{max-width:none;padding:0;font-size:12pt}
+ nav,footer,.actions,#result,.feedback,.foot,noscript{display:none!important}
+ section.page,section.page[hidden]{display:block!important;break-after:page}
+ section.page:last-of-type{break-after:auto}
+ .over{margin:0 0 3mm}h1{font-size:21pt}.rule{font-size:10.5pt}.example{font-size:11pt}
+ li{line-height:1.75;padding:2.2mm 0 2.2mm 1mm;break-inside:avoid}
+ input{color:black!important;background:transparent!important;border-color:black!important}
+ .speak{font-size:11pt;margin-top:5mm;break-inside:avoid}
+}
+
+
+nav b a{color:#15494b;display:inline-flex;align-items:center;text-decoration:none;gap:7px;letter-spacing:0;font:650 14px/1.5 system-ui,sans-serif}
+nav b a:hover{text-decoration:underline;text-underline-offset:3px}
+nav b a span{font-size:20px;font-weight:400;line-height:1}
+:root{--blue:#125655;--text:#152f33;--dim:#516267;--line:#cbd8d6}
+input{color:#125655}
+input:focus{background:#edf8f7;border-color:#1a6c68;box-shadow:0 1px #1a6c68}
+#check:hover{background:#0b403f}
+h1{color:#133e42}
+@media(min-width:601px){nav select{max-width:62%}}
+@media(max-width:600px){input{font-size:17px}li{overflow-wrap:break-word}}
+
+</style><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#125655"></head>
+<body>
+<nav><b><a href="./index.html"><span aria-hidden="true">←</span> Cuaderno de español</a></b><select aria-label="Elegir tema" id="topics">
+<option value="0">01 · El imperfecto</option>
+<option value="1">02 · Los reflexivos en pasado</option>
+</select></nav><noscript>Activa JavaScript para corregir y guardar las respuestas.</noscript><main>
+<section class="page" id="s1" aria-labelledby="t1">
+ <div class="over">Hoja 01 de 02 <span>· &nbsp; 21 de diciembre de 2026</span></div>
+ <h1 id="t1">El imperfecto</h1>
+ <p class="rule">Di la frase en voz alta. Luego escribe el verbo en imperfecto. Fíjate en el sujeto.</p><p class="example"><b>Ejemplo</b> De pequeño, yo <strong>leía</strong> en el tren. <i>(leer)</i></p>
+ <ol>
+<li><span class="sentence">Antes, Marta y yo <input type="text" name="i0" id="i0" aria-label="Ejercicio 1, hueco 1, vivir" aria-describedby="hint1-1" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> en el mismo barrio de Madrid. <i>(vivir)</i></span><small class="feedback" aria-live="polite" id="hint1-1"></small></li>
+<li><span class="sentence">¿Cuántos años <input type="text" name="i1" id="i1" aria-label="Ejercicio 2, hueco 1, tener" aria-describedby="hint1-2" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> vosotros cuando os conocisteis? <i>(tener)</i></span><small class="feedback" aria-live="polite" id="hint1-2"></small></li>
+<li><span class="sentence">Mis primos <input type="text" name="i2" id="i2" aria-label="Ejercicio 3, hueco 1, ir" aria-describedby="hint1-3" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> al pueblo todos los veranos. <i>(ir)</i></span><small class="feedback" aria-live="polite" id="hint1-3"></small></li>
+<li><span class="sentence">De niños, mi hermano y yo <input type="text" name="i3" id="i3" aria-label="Ejercicio 4, hueco 1, tener" aria-describedby="hint1-4" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> dos bicis iguales. <i>(tener)</i></span><small class="feedback" aria-live="polite" id="hint1-4"></small></li>
+<li><span class="sentence">¿En qué barrio <input type="text" name="i4" id="i4" aria-label="Ejercicio 5, hueco 1, vivir" aria-describedby="hint1-5" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> tú y tu hermana en aquella época? <i>(vivir)</i></span><small class="feedback" aria-live="polite" id="hint1-5"></small></li>
+<li><span class="sentence">Los viernes, mis compañeros y yo <input type="text" name="i5" id="i5" aria-label="Ejercicio 6, hueco 1, jugar" aria-describedby="hint1-6" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> al pádel. <i>(jugar)</i></span><small class="feedback" aria-live="polite" id="hint1-6"></small></li>
+<li><span class="sentence">De pequeños, ¿cómo <input type="text" name="i6" id="i6" aria-label="Ejercicio 7, hueco 1, ir" aria-describedby="hint1-7" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> vosotros al colegio? <i>(ir)</i></span><small class="feedback" aria-live="polite" id="hint1-7"></small></li>
+<li><span class="sentence">En Granada, un amigo y yo <input type="text" name="i7" id="i7" aria-label="Ejercicio 8, hueco 1, ir" aria-describedby="hint1-8" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> a esquiar los sábados. <i>(ir)</i></span><small class="feedback" aria-live="polite" id="hint1-8"></small></li>
+<li><span class="sentence">Mis amigos <input type="text" name="i8" id="i8" aria-label="Ejercicio 9, hueco 1, vivir" aria-describedby="hint1-9" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> en el centro y nosotros <input type="text" name="i9" id="i9" aria-label="Ejercicio 9, hueco 2, vivir" aria-describedby="hint1-9" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> en las afueras. <i>(vivir)</i></span><small class="feedback" aria-live="polite" id="hint1-9"></small></li>
+<li><span class="sentence">Nosotros <input type="text" name="i10" id="i10" aria-label="Ejercicio 10, hueco 1, comer" aria-describedby="hint1-10" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> en casa. ¿Y vosotros dónde <input type="text" name="i11" id="i11" aria-label="Ejercicio 10, hueco 2, comer" aria-describedby="hint1-10" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off">? <i>(comer)</i></span><small class="feedback" aria-live="polite" id="hint1-10"></small></li>
+</ol><aside class="speak"><b>Práctica oral · 1 minuto</b>Cuéntale a tu profesora qué hacíais tú y tus amigos los fines de semana en España. Luego pregúntale qué hacían ella y sus amigos. Usa «nosotros» y «vosotros».</aside></section>
+<section class="page" id="s2" aria-labelledby="t2">
+ <div class="over">Hoja 02 de 02 <span>· &nbsp; 21 de diciembre de 2026</span></div>
+ <h1 id="t2">Los reflexivos en pasado</h1>
+ <p class="rule">Di la frase en voz alta. Escribe el pronombre y el verbo en el mismo hueco. Usa el imperfecto para una costumbre y el indefinido para una acción terminada.</p><p class="example"><b>Ejemplo</b> Antes <strong>me duchaba</strong> por la noche. Ayer <strong>me duché</strong> por la mañana. <i>(ducharse · yo)</i></p>
+ <ol>
+<li><span class="sentence">Ayer entré en el teatro y <input type="text" name="i12" id="i12" aria-label="Ejercicio 1, hueco 1, sentarse · yo" aria-describedby="hint2-1" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> en la primera fila. <i>(sentarse · yo)</i></span><small class="feedback" aria-live="polite" id="hint2-1"></small></li>
+<li><span class="sentence">Antes, vosotros <input type="text" name="i13" id="i13" aria-label="Ejercicio 2, hueco 1, levantarse" aria-describedby="hint2-2" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> a las seis todos los días. <i>(levantarse)</i></span><small class="feedback" aria-live="polite" id="hint2-2"></small></li>
+<li><span class="sentence">¿Dónde <input type="text" name="i14" id="i14" aria-label="Ejercicio 3, hueco 1, sentarse" aria-describedby="hint2-3" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> tú ayer cuando llegaste a clase? <i>(sentarse)</i></span><small class="feedback" aria-live="polite" id="hint2-3"></small></li>
+<li><span class="sentence">De niños, mi hermana y yo <input type="text" name="i15" id="i15" aria-label="Ejercicio 4, hueco 1, quedarse" aria-describedby="hint2-4" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> con los abuelos cada viernes. <i>(quedarse)</i></span><small class="feedback" aria-live="polite" id="hint2-4"></small></li>
+<li><span class="sentence">Anoche, mis amigos <input type="text" name="i16" id="i16" aria-label="Ejercicio 5, hueco 1, sentarse" aria-describedby="hint2-5" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> en la terraza y pidieron dos cafés. <i>(sentarse)</i></span><small class="feedback" aria-live="polite" id="hint2-5"></small></li>
+<li><span class="sentence">El domingo pasado, ¿a qué hora <input type="text" name="i17" id="i17" aria-label="Ejercicio 6, hueco 1, levantarse" aria-describedby="hint2-6" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> vosotros para ir al aeropuerto? <i>(levantarse)</i></span><small class="feedback" aria-live="polite" id="hint2-6"></small></li>
+<li><span class="sentence">En el colegio, ¿dónde <input type="text" name="i18" id="i18" aria-label="Ejercicio 7, hueco 1, sentarse" aria-describedby="hint2-7" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> tú y tu mejor amigo todos los días? <i>(sentarse)</i></span><small class="feedback" aria-live="polite" id="hint2-7"></small></li>
+<li><span class="sentence">El sábado, Ana y yo <input type="text" name="i19" id="i19" aria-label="Ejercicio 8, hueco 1, sentarse" aria-describedby="hint2-8" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> en un banco del Retiro para descansar. <i>(sentarse)</i></span><small class="feedback" aria-live="polite" id="hint2-8"></small></li>
+<li><span class="sentence">Antes, Luis y yo <input type="text" name="i20" id="i20" aria-label="Ejercicio 9, hueco 1, levantarse" aria-describedby="hint2-9" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> tarde los domingos. Ayer <input type="text" name="i21" id="i21" aria-label="Ejercicio 9, hueco 2, levantarse" aria-describedby="hint2-9" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> a las siete. <i>(levantarse)</i></span><small class="feedback" aria-live="polite" id="hint2-9"></small></li>
+<li><span class="sentence">Ayer vosotros <input type="text" name="i22" id="i22" aria-label="Ejercicio 10, hueco 1, quedarse" aria-describedby="hint2-10" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> hasta el final. Antes siempre <input type="text" name="i23" id="i23" aria-label="Ejercicio 10, hueco 2, quedarse" aria-describedby="hint2-10" lang="es" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off"> solo un rato. <i>(quedarse)</i></span><small class="feedback" aria-live="polite" id="hint2-10"></small></li>
+</ol><aside class="speak"><b>Práctica oral · 1 minuto</b>Imagina un viaje con amigos. Cuenta a qué hora os levantabais normalmente y qué pasó el último día. ¿Dónde os sentasteis en el tren? ¿Quién se quedó dormido?</aside></section>
+</main>
+<div class="actions"><button id="check">Comprobar</button><button id="reveal">Ver soluciones</button><button id="clear" type="button">Repetir hoja</button></div>
+<p id="result" role="status"></p>
+<footer><button id="prev">← Anterior</button><small id="saveInfo"></small><button id="next">Siguiente →</button></footer>
+<details class="foot" id="history"><summary>Primer intento y resultados</summary>
+<p>Se guarda la primera respuesta que compruebas en cada hueco. Puedes corregirla o repetir la hoja sin perder ese primer intento. Las tildes se cuentan aparte.</p>
+<div id="summary" class="counts"></div>
+<div id="errors"></div>
+<button id="export" type="button">Descargar resultados de las dos hojas (.json)</button>
+</details>
+<script>
+const data=[{"id":0,"sheet":1,"topic":"imperfecto_personas","question":1,"blank":1,"prompt":"Antes, Marta y yo ___ en el mismo barrio de Madrid.","verb":"vivir","subject":"nosotros","tense":"imperfecto","answer":"vivíamos"},{"id":1,"sheet":1,"topic":"imperfecto_personas","question":2,"blank":1,"prompt":"¿Cuántos años ___ vosotros cuando os conocisteis?","verb":"tener","subject":"vosotros","tense":"imperfecto","answer":"teníais"},{"id":2,"sheet":1,"topic":"imperfecto_personas","question":3,"blank":1,"prompt":"Mis primos ___ al pueblo todos los veranos.","verb":"ir","subject":"ellos","tense":"imperfecto","answer":"iban"},{"id":3,"sheet":1,"topic":"imperfecto_personas","question":4,"blank":1,"prompt":"De niños, mi hermano y yo ___ dos bicis iguales.","verb":"tener","subject":"nosotros","tense":"imperfecto","answer":"teníamos"},{"id":4,"sheet":1,"topic":"imperfecto_personas","question":5,"blank":1,"prompt":"¿En qué barrio ___ tú y tu hermana en aquella época?","verb":"vivir","subject":"vosotros","tense":"imperfecto","answer":"vivíais"},{"id":5,"sheet":1,"topic":"imperfecto_personas","question":6,"blank":1,"prompt":"Los viernes, mis compañeros y yo ___ al pádel.","verb":"jugar","subject":"nosotros","tense":"imperfecto","answer":"jugábamos"},{"id":6,"sheet":1,"topic":"imperfecto_personas","question":7,"blank":1,"prompt":"De pequeños, ¿cómo ___ vosotros al colegio?","verb":"ir","subject":"vosotros","tense":"imperfecto","answer":"ibais"},{"id":7,"sheet":1,"topic":"imperfecto_personas","question":8,"blank":1,"prompt":"En Granada, un amigo y yo ___ a esquiar los sábados.","verb":"ir","subject":"nosotros","tense":"imperfecto","answer":"íbamos"},{"id":8,"sheet":1,"topic":"imperfecto_personas","question":9,"blank":1,"prompt":"Mis amigos ___ en el centro y nosotros ___ en las afueras.","verb":"vivir","subject":"ellos","tense":"imperfecto","answer":"vivían"},{"id":9,"sheet":1,"topic":"imperfecto_personas","question":9,"blank":2,"prompt":"Mis amigos ___ en el centro y nosotros ___ en las afueras.","verb":"vivir","subject":"nosotros","tense":"imperfecto","answer":"vivíamos"},{"id":10,"sheet":1,"topic":"imperfecto_personas","question":10,"blank":1,"prompt":"Nosotros ___ en casa. ¿Y vosotros dónde ___?","verb":"comer","subject":"nosotros","tense":"imperfecto","answer":"comíamos"},{"id":11,"sheet":1,"topic":"imperfecto_personas","question":10,"blank":2,"prompt":"Nosotros ___ en casa. ¿Y vosotros dónde ___?","verb":"comer","subject":"vosotros","tense":"imperfecto","answer":"comíais"},{"id":12,"sheet":2,"topic":"reflexivos_pasado","question":1,"blank":1,"prompt":"Ayer entré en el teatro y ___ en la primera fila.","verb":"sentarse","subject":"yo","tense":"indefinido","answer":"me senté"},{"id":13,"sheet":2,"topic":"reflexivos_pasado","question":2,"blank":1,"prompt":"Antes, vosotros ___ a las seis todos los días.","verb":"levantarse","subject":"vosotros","tense":"imperfecto","answer":"os levantabais"},{"id":14,"sheet":2,"topic":"reflexivos_pasado","question":3,"blank":1,"prompt":"¿Dónde ___ tú ayer cuando llegaste a clase?","verb":"sentarse","subject":"tú","tense":"indefinido","answer":"te sentaste"},{"id":15,"sheet":2,"topic":"reflexivos_pasado","question":4,"blank":1,"prompt":"De niños, mi hermana y yo ___ con los abuelos cada viernes.","verb":"quedarse","subject":"nosotros","tense":"imperfecto","answer":"nos quedábamos"},{"id":16,"sheet":2,"topic":"reflexivos_pasado","question":5,"blank":1,"prompt":"Anoche, mis amigos ___ en la terraza y pidieron dos cafés.","verb":"sentarse","subject":"ellos","tense":"indefinido","answer":"se sentaron"},{"id":17,"sheet":2,"topic":"reflexivos_pasado","question":6,"blank":1,"prompt":"El domingo pasado, ¿a qué hora ___ vosotros para ir al aeropuerto?","verb":"levantarse","subject":"vosotros","tense":"indefinido","answer":"os levantasteis"},{"id":18,"sheet":2,"topic":"reflexivos_pasado","question":7,"blank":1,"prompt":"En el colegio, ¿dónde ___ tú y tu mejor amigo todos los días?","verb":"sentarse","subject":"vosotros","tense":"imperfecto","answer":"os sentabais"},{"id":19,"sheet":2,"topic":"reflexivos_pasado","question":8,"blank":1,"prompt":"El sábado, Ana y yo ___ en un banco del Retiro para descansar.","verb":"sentarse","subject":"nosotros","tense":"indefinido","answer":"nos sentamos"},{"id":20,"sheet":2,"topic":"reflexivos_pasado","question":9,"blank":1,"prompt":"Antes, Luis y yo ___ tarde los domingos. Ayer ___ a las siete.","verb":"levantarse","subject":"nosotros","tense":"imperfecto","answer":"nos levantábamos"},{"id":21,"sheet":2,"topic":"reflexivos_pasado","question":9,"blank":2,"prompt":"Antes, Luis y yo ___ tarde los domingos. Ayer ___ a las siete.","verb":"levantarse","subject":"nosotros","tense":"indefinido","answer":"nos levantamos"},{"id":22,"sheet":2,"topic":"reflexivos_pasado","question":10,"blank":1,"prompt":"Ayer vosotros ___ hasta el final. Antes siempre ___ solo un rato.","verb":"quedarse","subject":"vosotros","tense":"indefinido","answer":"os quedasteis"},{"id":23,"sheet":2,"topic":"reflexivos_pasado","question":10,"blank":2,"prompt":"Ayer vosotros ___ hasta el final. Antes siempre ___ solo un rato.","verb":"quedarse","subject":"vosotros","tense":"imperfecto","answer":"os quedabais"}];
+'use strict';
+const byId=id=>document.getElementById(id);
+const pages=[byId('s1'),byId('s2')], fields=data.map(d=>byId('i'+d.id));
+const key='es.practica.2026-12-21.v1';
+const stamp=()=>new Date().toISOString();
+const normalize=s=>s.normalize('NFC').trim().toLowerCase().replace(/\s+/g,' ').replace(/[.,!?]+$/g,'').trim();
+const plain=s=>s.replace(/[áéíóú]/g,c=>'aeiou'['áéíóú'.indexOf(c)]);
+function grade(value,answer){
+ const value0=normalize(value),answer0=normalize(answer);
+ if(!value0)return 'empty';
+ if(value0===answer0)return 'good';
+ return plain(value0)===plain(answer0)?'accent':'wrong';
+}
+const onSheet=p=>data.filter(d=>d.sheet===p+1);
+const status=d=>grade(fields[d.id].value,d.answer);
+let current=0,revealed=false,canSave=true;
+let book={created:stamp(),current:0,log:data.map(()=>({draft:'',tries:[],shown:null,reason:''}))};
+const entry=d=>book.log[d.id];
+const first=d=>entry(d).tries[0];
+function restore(){
+ try{
+  const b=JSON.parse(localStorage.getItem(key));
+  if(b&&[0,1].includes(b.current)&&Array.isArray(b.log)&&b.log.length===data.length&&
+    b.log.every(r=>typeof r.draft==='string'&&Array.isArray(r.tries))){
+   book=b;current=b.current;
+  }
+ }catch(e){canSave=false}
+ data.forEach(d=>{fields[d.id].value=entry(d).draft});
+}
+function save(){
+ book.current=current;
+ data.forEach(d=>{entry(d).draft=fields[d.id].value});
+ try{localStorage.setItem(key,JSON.stringify(book));canSave=true}catch(e){canSave=false}
+ byId('saveInfo').textContent=canSave?'Guardado en este navegador':'Solo en esta sesión. Descarga los resultados antes de cerrar.';
+}
+function logAttempt(d,show){
+ const r=entry(d),v=fields[d.id].value,mark=status(d);
+ const last=r.tries[r.tries.length-1];
+ if(mark!=='empty'&&(!last||last.value!==v)){
+  r.tries.push({value:v,mark,at:stamp(),after_solution:!!r.shown});
+ }
+ if(show&&!r.shown)r.shown=stamp();
+}
+function outcome(d){
+ const row=entry(d), f=first(d);
+ if(!f||f.after_solution)return row.shown?'shown_first':'pending';
+ return f.mark;
+}
+function fixedAlone(d){
+ return outcome(d)==='wrong'&&entry(d).tries.slice(1).some(t=>!t.after_solution&&(t.mark==='good'||t.mark==='accent'));
+}
+function summary(items){
+ const count=m=>items.filter(d=>outcome(d)===m).length;
+ const exact=count('good'),accents=count('accent'),missed=count('wrong');
+ return {total:items.length,attempted:exact+accents+missed,exact,accents,correct_form:exact+accents,
+  wrong_form:missed,corrected_without_solution:items.filter(fixedAlone).length,shown_before_attempt:count('shown_first'),pending:count('pending')};
+}
+function feedback(d){
+ const mark=status(d),v=normalize(fields[d.id].value);
+ if(mark==='good')return '';
+ if(mark==='empty')return 'Falta una respuesta.';
+ if(mark==='accent')return 'Revisa la tilde.';
+ if(d.sheet===1){
+  if(d.verb==='ir')return 'Ir es irregular en imperfecto. Piensa en «iba» y cambia la persona.';
+  if(d.verb==='vivir'&&plain(v).includes('vivir'))return 'Es una descripción del pasado. Quita la r del infinitivo.';
+  if(d.subject==='nosotros'&&plain(v).endsWith('n'))return 'El grupo incluye a quien habla. Usa la forma de nosotros.';
+  if(d.subject==='vosotros')return 'Hablas con varias personas. Revisa la terminación de vosotros.';
+  return 'Revisa la terminación para «'+d.subject+'» en imperfecto.';
+ }
+ const [pron,verb]=d.answer.split(' '), words=v.split(' '), reflexive=/^(me|te|se|nos|os)$/;
+ const hints=[];
+ if(words[0]!==pron)hints.push((reflexive.test(words[0])?'Revisa el pronombre':'Falta el pronombre reflexivo')+' para «'+d.subject+'».');
+ const gotVerb=words.slice(reflexive.test(words[0])?1:0).join(' ');
+ if(plain(gotVerb)!==plain(verb)){
+  if(d.tense==='imperfecto')hints.push('Es una costumbre. Usa el imperfecto de «'+d.subject+'».');
+  else hints.push('Es una acción terminada. Usa el indefinido de «'+d.subject+'».');
+ }else if(gotVerb!==verb)hints.push('Revisa la tilde del verbo.');
+ return hints.join(' ')||'Revisa el pronombre y el verbo.';
+}
+function clearMark(d){
+ const f=fields[d.id];f.className='';f.removeAttribute('aria-invalid');
+ const msg=byId('hint'+d.sheet+'-'+d.question);msg.textContent='';msg.className='feedback';
+}
+function hideMarks(){
+ onSheet(current).forEach(clearMark);revealed=false;
+ byId('reveal').textContent='Ver soluciones';byId('result').textContent='';
+}
+function check(show=false){
+ const ds=onSheet(current);
+ if(show&&ds.some(d=>status(d)==='empty'&&!first(d)&&!entry(d).shown)&&
+   !confirm('¿Ver todas las soluciones de esta hoja? Los huecos sin intentar quedarán marcados como vistos sin respuesta.'))return;
+ hideMarks();revealed=show;
+ byId('reveal').textContent=show?'Ocultar soluciones':'Ver soluciones';
+ let exact=0,accent=0,wrong=0,pending=0;
+ ds.forEach(d=>{
+  logAttempt(d,show);
+  const mark=status(d),f=fields[d.id];f.className=mark;
+  if(mark==='wrong'||mark==='accent')f.setAttribute('aria-invalid','true');
+ });
+ for(let q=1;q<=10;q++){
+  const group=ds.filter(d=>d.question===q),marks=group.map(status);
+  const out=byId('hint'+(current+1)+'-'+q);
+  if(marks.includes('empty'))pending++;
+  else if(marks.includes('wrong'))wrong++;
+  else if(marks.includes('accent'))accent++;
+  else exact++;
+  if(show){
+   out.textContent='Solución · '+group.map(d=>d.answer).join(' / ');out.className='feedback key';
+  }else if(marks.every(x=>x==='good')){
+   out.textContent='✓ Correcto';out.className='feedback ok';
+  }else if(!marks.every(x=>x==='empty')){
+   out.textContent=group.map(d=>feedback(d)?(group.length>1?'Hueco '+d.blank+' · ':'')+feedback(d):'').filter(Boolean).join(' ');
+   if(!marks.includes('wrong'))out.className='feedback tonic';
+  }
+ }
+ byId('result').textContent=[exact+' de 10 frases correctas',accent?'Solo tildes '+accent:'',wrong?'Por corregir '+wrong:'',pending?'Sin completar '+pending:''].filter(Boolean).join('  ·  ');
+ save();renderSummary();
+}
+const reasons=[['','Sin clasificar'],['typo','Error al teclear'],['attention','Despiste'],['retrieval','Lo sabía, pero no me salió'],['knowledge','No sabía la forma'],['unsure','No estoy seguro']];
+function renderSummary(){
+ const box=byId('summary'),errs=byId('errors');box.replaceChildren();errs.replaceChildren();
+ for(const p of [0,1]){
+  const m=summary(onSheet(p)),line=document.createElement('p');
+  line.textContent='Hoja '+(p+1)+' · '+m.attempted+'/'+m.total+' huecos intentados sin ver la solución'+
+   (m.attempted?' · '+m.correct_form+' formas correctas ('+m.accents+' con error de tilde)':'')+
+   (m.wrong_form?' · '+m.corrected_without_solution+' de '+m.wrong_form+' errores de forma corregidos sin ver la solución':'')+
+   (m.shown_before_attempt?' · '+m.shown_before_attempt+' vistos antes de responder':'');
+  box.append(line);
+ }
+ const mistakes=data.filter(d=>outcome(d)==='wrong');
+ if(!mistakes.length)return;
+ const note=document.createElement('p');note.textContent='Opcional · ¿Qué pasó en el primer intento?';errs.append(note);
+ for(const d of mistakes){
+  const line=document.createElement('label'),txt=document.createElement('span'),sel=document.createElement('select');
+  line.className='labels';txt.textContent='Hoja '+d.sheet+' · '+d.question+(d.question>=9?'.'+d.blank:'')+'  «'+first(d).value+'»';
+  for(const [code,label] of reasons)sel.add(new Option(label,code));
+  sel.value=entry(d).reason;sel.onchange=()=>{entry(d).reason=sel.value;save()};
+  line.append(txt,sel);errs.append(line);
+ }
+}
+function results(){
+ return {session_id:'practica-2026-12-21',language:'es-ES',created:book.created,exported:stamp(),
+  scope:'One item per blank. A first attempt is the first nonempty value checked before its solution was shown. Accents are distinct from form errors. Spoken practice is not scored.',
+  sheets:[1,2].map(n=>({sheet:n,...summary(onSheet(n-1))})),
+  items:data.map(d=>({...d,first_attempt:outcome(d),self_corrected:fixedAlone(d),...entry(d),current_mark:status(d)}))};
+}
+function download(){
+ save();const blob=new Blob([JSON.stringify(results(),null,2)],{type:'application/json;charset=utf-8'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Resultados-2026-12-21.json';
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+}
+function showPage(n,scroll=true){
+ hideMarks();current=n;
+ pages.forEach((s,i)=>s.hidden=i!==current);
+ byId('topics').value=String(n);byId('prev').disabled=n===0;byId('next').disabled=n===1;
+ byId('history').open=false;
+ hideMarks();save();renderSummary();if(scroll)window.scrollTo(0,0);
+}
+byId('topics').onchange=e=>showPage(Number(e.target.value));
+byId('next').onclick=()=>showPage(1);byId('prev').onclick=()=>showPage(0);
+byId('check').onclick=()=>check(false);
+byId('reveal').onclick=()=>revealed?hideMarks():check(true);
+byId('export').onclick=download;
+byId('clear').onclick=()=>{
+ const ds=onSheet(current);
+ if(ds.some(d=>fields[d.id].value)&&!confirm('¿Vaciar esta hoja para practicar otra vez? Se conservan los intentos comprobados.'))return;
+ ds.forEach(d=>fields[d.id].value='');hideMarks();save();fields[ds[0].id].focus();
+};
+data.forEach(d=>{
+ const f=fields[d.id];
+ f.oninput=()=>{
+  if(revealed)hideMarks();else onSheet(current).filter(x=>x.question===d.question).forEach(clearMark);
+  byId('result').textContent='';save();
+ };
+ f.onkeydown=e=>{
+  if(e.key==='Enter'&&!e.isComposing){
+   e.preventDefault();
+   const next=data[d.id+1];if(next&&next.sheet===d.sheet)fields[next.id].focus();else byId('check').focus();
+  }
+ };
+});
+const startTopic=()=>{const match=location.hash.match(/^#hoja-(\d+)$/);if(!match)return;const page=Number(match[1])-1;if(page>=0&&page<pages.length){current=page;try{history.replaceState(null,'',location.pathname+location.search)}catch{}}};
+restore();startTopic();showPage(current,false);
+
+</script></body></html>
