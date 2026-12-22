@@ -60,6 +60,8 @@ header .bar{padding-block:17px}.brand{font-size:16px;gap:8px}.level{font-size:12
 .go{margin-top:17px}.previous .go{margin-top:7px;padding:6px 0}
 ol{grid-template-columns:1fr}h2{font-size:26px}.meta{gap:7px 12px}
 }
+.speakLink{display:block;width:fit-content;margin:0 30px 19px;font-size:14px;font-weight:600;text-underline-offset:3px}
+@media(max-width:620px){.speakLink{margin-inline:19px}}
 </style>
 </head>
 <body>
@@ -69,10 +71,10 @@ ol{grid-template-columns:1fr}h2{font-size:26px}.meta{gap:7px 12px}
 <article class="feature">
 <div class="body">
 <div class="text">
-<p class="meta"><b>Última práctica</b><time datetime="2026-12-21">21 de diciembre de 2026</time></p>
-<h2>El imperfecto y los verbos reflexivos</h2>
-<p class="numbers">20 ejercicios · 2 hojas · 10–15 min</p>
-<a class="go" href="./2026-12-21.html" id="latest"><span style="font:inherit">Empezar</span> <span aria-hidden="true">→</span></a>
+<p class="meta"><b>Después de clase</b><time datetime="2026-12-21">21 de diciembre de 2026</time></p>
+<h2>Rutinas y anécdotas de clase</h2>
+<p class="numbers">30 ejercicios · 3 retos orales · 15–20 min</p>
+<a class="go" href="./2026-12-21-repaso.html" id="latest"><span style="font:inherit">Empezar</span> <span aria-hidden="true">→</span></a>
 </div>
 <svg class="art" viewBox="0 0 330 215" fill="none" aria-hidden="true">
 <circle cx="224" cy="85" r="67" fill="#f3c397"/>
@@ -92,6 +94,15 @@ ol{grid-template-columns:1fr}h2{font-size:26px}.meta{gap:7px 12px}
 <circle cx="165" cy="43" r="4" fill="#225957"/>
 </g></svg>
 </div>
+<details><summary>Elegir una hoja</summary><ol><li><a href="./2026-12-21-repaso.html#hoja-1"><span>01</span> El pronombre cambia de sitio</a></li>
+<li><a href="./2026-12-21-repaso.html#hoja-2"><span>02</span> ¿Sentarse o sentirse?</a></li>
+<li><a href="./2026-12-21-repaso.html#hoja-3"><span>03</span> Nosotros y vosotros en pasado</a></li></ol></details><a class="speakLink" href="./2026-12-21-repaso.html#oral-1">Ir directamente a la práctica oral →</a>
+</article>
+<article class="previous">
+<div class="body"><div class="text"><p class="meta"><b>Antes de clase</b><time datetime="2026-12-21">21 de diciembre de 2026</time></p>
+<h2>El imperfecto y los verbos reflexivos</h2>
+<p class="numbers">20 ejercicios · 2 hojas · 10–15 min</p>
+</div><a class="go" href="./2026-12-21.html" id="morning"><span style="font:inherit">Abrir práctica</span> <span aria-hidden="true">→</span></a></div>
 <details><summary>Elegir una hoja</summary><ol><li><a href="./2026-12-21.html#hoja-1"><span>01</span> El imperfecto</a></li>
 <li><a href="./2026-12-21.html#hoja-2"><span>02</span> Los reflexivos en pasado</a></li></ol></details>
 </article>
@@ -118,10 +129,10 @@ ol{grid-template-columns:1fr}h2{font-size:26px}.meta{gap:7px 12px}
 </main>
 <footer><p><b>Tu progreso se guarda en este navegador.</b> Si cambias de dispositivo, las respuestas no se sincronizan.</p></footer>
 <script>
-for(const [id,key] of [['latest','es.practica.2026-12-21.v1'],['archive','es.practica.2026-12-20.v1']]){
+for(const [id,key] of [['latest','es.practica.2026-12-21.repaso.v1'],['morning','es.practica.2026-12-21.v1'],['archive','es.practica.2026-12-20.v1']]){
  try{
  const state=JSON.parse(localStorage.getItem(key));
- if(state&&(state.current>0||state.values?.some(v=>v.trim())||state.log?.some(r=>r.draft.trim()||r.tries.length))){
+ if(state&&(state.current>0||state.oral?.some(x=>x.first||x.shown)||state.values?.some(v=>v.trim())||state.log?.some(r=>r.draft.trim()||r.tries.length))){
  document.getElementById(id).firstElementChild.textContent='Continuar';
  }
  }catch{}
